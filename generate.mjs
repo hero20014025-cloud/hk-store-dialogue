@@ -37,7 +37,7 @@ async function run() {
       response_format: { type: 'json_object' },
       messages: [{
         role: 'user',
-        content: `今天是${today}。以下是香港今日最新新聞與城中熱話標題：\n【${newsContext}】\n\n請從中挑選輕鬆、有趣、貼近民生的話題（自動過濾嚴肅悲劇或敏感政治事件），結合今日日期與香港地道文化，為《3D港式便利店》遊戲生成今日新鮮對白：\n1. customerLines（15句）：街坊客人買嘢/排隊時隨口噏的幽默廣東話八卦。\n2. staffThoughts（15句）：便利店打工仔對今日熱話或客人的搞笑內心獨白。\n\n必須嚴格回傳純 JSON 格式：{"date":"${today}","topicsUsed":["採用的2-3個話題關鍵字"],"customerLines":[{"zh":"廣東話對白","en":"English line"}],"staffThoughts":[{"zh":"店員廣東話內心獨白","en":"Staff English thought"}]}`
+        content: `今天是${today}。以下是香港今日最新新聞與城中熱話標題：\n【${newsContext}】\n\n請從中挑選輕鬆、有趣、貼近民生的話題（自動過濾嚴肅悲劇或敏感政治事件），結合今日日期與香港地道文化，為《3D港式便利店》遊戲生成今日新鮮對白：\n1. customerLines（15句）：街坊客人買嘢/排隊時隨口噏的幽默廣東話八卦，並附上自然流暢的英文與日文翻譯。\n2. staffThoughts（15句）：便利店打工仔對今日熱話或客人的搞笑內心獨白，並附上自然流暢的英文與日文翻譯。\n\n必須嚴格回傳純 JSON 格式：{"date":"${today}","topicsUsed":["採用的2-3個話題關鍵字"],"customerLines":[{"zh":"廣東話對白","en":"English line","ja":"日本語のセリフ"}],"staffThoughts":[{"zh":"店員廣東話內心獨白","en":"Staff English thought","ja":"店員の心の声（日本語）"}]}`
       }]
     })
   });
