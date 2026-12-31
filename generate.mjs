@@ -47,7 +47,8 @@ async function run() {
   const headlines = [...new Set([...googleHk, ...rthkLocal])].slice(0, 15);
   const newsContext = headlines.length > 0 ? headlines.join('；') : '香港日常街坊生活、茶餐廳加價、放工搭車迫爆';
 
-  const prompt = `今天是${today}。以下是香港今日最新新聞與城中熱話標題：\n【${newsContext}】\n\n請從中挑選輕鬆、有趣、貼近民生的話題（自動過濾嚴肅悲劇或敏感政治事件），結合今日日期與香港地道文化，為《3D港式便利店》遊戲生成今日新鮮對白：\n1. customerLines（15句）：街坊客人買嘢/排隊時隨口噏的幽默廣東話八卦，並附上自然流暢的英文與日文翻譯。\n2. staffThoughts（15句）：便利店打工仔對今日熱話或客人的搞笑內心獨白，並附上自然流暢的英文與日文翻譯。\n\n必須嚴格只回傳純 JSON 格式（不要任何多餘解釋文字）：{"date":"${today}","topicsUsed":["採用的2-3個話題關鍵字"],"customerLines":[{"zh":"廣東話對白","en":"English line","ja":"日本語のセリフ"}],"staffThoughts":[{"zh":"店員廣東話內心獨白","en":"Staff English thought","ja":"店員の心の声（日本語）"}]}`;
+    const prompt = `今天是${today}。以下是香港今日最新新聞與城中熱話標題：\n【${newsContext}】\n\n請從中挑選輕鬆、有趣、貼近民生的話題（自動過濾嚴肅悲劇或敏感政治事件），結合今日日期與香港地道文化，為《3D港式便利店》遊戲生成今日新鮮對白（每句廣東話控制在15字以內，保持簡短幽默）：\n1. customerLines（25句）：不同街坊客人買嘢/排隊時隨口噏的幽默廣東話八卦，並附上自然流暢的英文與日文翻譯。\n2. staffThoughts（5句）：便利店打工仔對今日熱話或客人的搞笑內心獨白，並附上自然流暢的英文與日文翻譯。\n\n必須嚴格只回傳純 JSON 格式（不要任何多餘解釋文字）：{"date":"${today}","topicsUsed":["採用的2-3個話題關鍵字"],"customerLines":[{"zh":"廣東話對白","en":"English line","ja":"日本語のセリフ"}],"staffThoughts":[{"zh":"店員廣東話內心獨白","en":"Staff English thought","ja":"店員の心の声（日本語）"}]}`;
+
 
   // 全部皆為 100% 免費模型（:free），絕不扣除帳戶餘額；遇到塞車自動切換下一個
   const freeModels = [
