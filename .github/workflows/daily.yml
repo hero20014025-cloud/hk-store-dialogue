@@ -14,10 +14,9 @@ async function fetchHeadlines(url, limit = 10) {
 async function run() {
   const today = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
-  // 免費抓取香港熱門焦點與本地生活新聞標題
   const [googleHk, rthkLocal] = await Promise.all([
-    fetchHeadlines('https://news.google.com/rss?hl=zh-HK&gl=HK&ceid=HK:zh-Hant', 12),
-    fetchHeadlines('https://rthk.hk/rthk/news/rss/c_expressnews_clocal.xml', 8)
+    fetchHeadlines('https://google.com', 12),
+    fetchHeadlines('https://rthk.hk', 8)
   ]);
 
   const headlines = [...new Set([...googleHk, ...rthkLocal])].slice(0, 15);
@@ -34,13 +33,15 @@ async function run() {
       response_format: { type: 'json_object' },
       messages: [{
         role: 'user',
-        content: `今天是${today}。以下是香港今日最新新聞與城中熱話標題：\n【${newsContext}】\n\n請從中挑選輕鬆、有趣、貼近民生的話題（自動過濾嚴肅悲劇或敏感政治事件），結合今日日期與香港地道文化，為《3D港式便利店》遊戲生成今日新鮮對白：\n1. customerLines（15句）：街坊客人買嘢/排隊時隨口噏的幽默廣東話八卦（例如講起加價、演唱會搶飛、北上消費、打風落雨、飲食熱話等）。\n2. staffThoughts（15句）：便利店打工仔對今日熱話或客人的搞笑內心獨白。\n\n必須嚴格回傳純 JSON 格式：{"date":"${today}","topicsUsed":["採用的2-3個話題關鍵字"],"customerLines":[{"zh":"廣東話對白","en":"English line"}],"staffThoughts":[{"zh":"店員廣東話內心獨白","en":"Staff English thought"}]}`
+        content: `今天是${today}。以下是香港今日最新新聞與城中熱話標題：\n【${newsContext}】\n\n請從中挑選輕鬆、有趣、貼近民生的話題（自動過濾嚴肅悲劇或敏感政治事件），結合今日日期與香港地道文化，為《3D港式便利店》遊戲生成今日新鮮對白：\n1. customerLines（15句）：街坊客人買嘢/排隊時隨口噏的幽默廣東話八卦。\n2. staffThoughts（15句）：便利店打工仔對今日熱話或客人的搞笑內心獨白。\n\n必須嚴格回傳純 JSON 格式：{"date":"${today}","topicsUsed":["採用的2-3個話題關鍵字"],"customerLines":[{"zh":"廣東話對白","en":"English line"}],"staffThoughts":[{"zh":"店員廣東話內心獨白","en":"Staff English thought"}]}`
       }]
     })
   });
 
   const data = await res.json();
-  const content = data.choices[0].message.content;
-  fs.writeFileSync('daily-dialogue.json', content);
+  if (!data.choices?.[0]?.message?.content) {
+    throw new Error('OpenRouter API Error: ' + JSON.stringify(data));
+  }
+  fs.writeFileSync('daily-dialogue.json', data.choices[0].message.content);
 }
 run();
