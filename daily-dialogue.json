@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-31",
+  "topicsUsed": ["尾班車", "漁農業路線"],
+  "customerLines": [
+    {
+      "zh": "今晚尾班車好抵，我先飲杯冰啤等車啦！",
+      "en": "The last bus is late tonight, I'll grab an iced beer first and wait for the bus!",
+      "ja": "今夜の最終バスが遅いので、先に氷ビールを買ってバスを待ちます！"
+    },
+    {
+      "zh": "唔好坐黑車，今晚尾班車最安全，等車先買張報紙睇新聞。",
+      "en": "Don't take illegal black cars, the last bus is safest tonight; while waiting I'll buy a newspaper and read the news.",
+      "ja": "違法な黒車はやめ、今夜の最終バスが一番安全、バスを待つ間に新聞を読む。"
+    },
+    {
+      "zh": "點解今日好多人搶買啤酒，估計係為除夕倒數要搞party呀！",
+      "en": "Why are so many buying beer today, probably because of the New Year's Eve countdown party!",
+      "ja": "今日はたくさんの人がビールを買うのは、除夕のカウントダウンパーティーのためですか！"
+    },
+    {
+      "zh": "我今次要去漁護署特色路線，睇下咁多啲魚塘同鄉野風光。",
+      "en": "I'm heading to the Fisheries Department's special route to see the fish ponds and countryside scenery.",
+      "ja": "漁護署の特色ルートへ行きます、たくさんの魚場と田舎の風光を見ます。"
+    },
+    {
+      "zh": "好多人話係今晚尾班車最抵，點解咁多人抢？",
+      "en": "Many people say the last bus is most important tonight, why are so many rushing?",
+      "ja": "多くの人々は今夜の最終バスが最重要と言います、なぜたくさんが抢るのか。"
+    },
+    {
+      "zh": "除夕海景好靚，我今次要搭去海邊睇倒數煙火。",
+      "en": "The New Year's Eve sea view is beautiful; I'm heading to the seaside to watch the countdown fireworks.",
+      "ja": "除夕の海景は美しい、今夜は海辺へ行きカウントダウン煙火を見ます。"
+    },
+    {
+      "zh": "我今日走㗎漁護署10條特色路線，睇下咁多啲農田同漁村。",
+      "en": "I'm walking the 10 special routes of the Fisheries Department today, seeing many farms and villages.",
+      "ja": "漁護署の10条特色ルートを走ります、たくさんの農地と漁村を見ます。"
+    },
+    {
+      "zh": "點解今日好多人買咗「黑車」保險套，估計係為防止黑車呀！",
+      "en": "Why are many buying 'black car' insurance today, probably to avoid illegal black cars?",
+      "ja": "今日はたくさんの人が「黒車」保険を買うのは、黒車を防ぐためですか！"
+    },
+    {
+      "zh": "我同朋友計劃仲坐去粉嶺軍地北村，睇下火場同消防嘅勁嘢。",
+      "en": "My friend plans to go to Fanling Military Area North Village to watch the fire and the fire brigade's effort.",
+      "ja": "友達と北村軍地へ行き、火事と消防の力を見ます。"
+    },
+    {
+      "zh": "粉嶺倉庫起火，消防到場灌救，我今日唔使去那邊啦。",
+      "en": "The warehouse in Fanling caught fire, the fire brigade arrived to douse it, I won't go there today.",
+      "ja": "粉嶺の倉庫が火事になり、消防隊が消しに来たが、今日はそこに行かない。"
+    },
+    {
+      "zh": "我今日買咗「特色路線」明信片，記住除夕海景。",
+      "en": "I bought a 'special route' postcard today, to remember the New Year's Eve sea view.",
+      "ja": "今日は「特色路線」の明信片を買いました、除夕の海景を思い出すためです。"
+    },
+    {
+      "zh": "今晚尾班車好多人，等咗好耐，點解唔使坐的士呀？",
+      "en": "Tonight many people wait for the last bus, it's been a while, why not take a taxi?",
+      "ja": "今夜の最終バスを待つ人が多く、長い間待ったが、なぜタクシーに乗らないのか。"
+    },
+    {
+      "zh": "點解今日好多人搭去芙蓉泌村，睇下斜坡有冇塌呀？",
+      "en": "Why are many heading to Fumong Bi Village to see if the slope has collapsed?",
+      "ja": "たくさんの人がフモンギン村へ行き、斜面が崩れたかどうかを見ます。"
+    },
+    {
+      "zh": "我今日喺店門外買咗熱騰騰嘅雞排，等咗尾班車返屋企。",
+      "en": "I bought a hot chicken cutlet outside the shop and am waiting for the last bus home, feeling very satisfied.",
+      "ja": "店の外で熱々のチキンカツを買いました、最終バスを待って家に帰り、満足です。"
+    },
+    {
+      "zh": "我今次要搭去海邊嘅特色路線，邊走邊食街邊睇除夕煙火。",
+      "en": "I'm taking the seaside special route today, walking while eating street food and watching the New Year fireworks.",
+      "ja": "今夜は海辺の特色ルートを歩き、辺りを散歩しながら除夕の煙火を見ます。"
+    }
+  ],
+  "staffThoughts": [
+    {
+      "zh": "哎呀，佢哋等咗好耐咁多，等咗尾班車先飲冰啤，真係好懶。",
+      "en": "Oh dear, they've been waiting so long, having an iced beer before the bus — so lazy.",
+      "ja": "ああ、そんなに長く待って、バスまでビールを飲むなんて、せっかくの時間を無駄にしているね。"
+    },
+    {
+      "zh": "唔好坐黑車，佢哋真係唔懂咁多黑車會冇安全呀。",
+      "en": "They really don't understand how unsafe illegal black cars can be.",
+      "ja": "違法な黒車の危険性を全く理解していないんだね。"
+    },
+    {
+      "zh": "點解今日好多人搶買啤酒，估計係為除夕倒數要搞party呀！",
+      "en": "Why are so many buying beer today, probably because of the New Year's Eve countdown party!",
+      "ja": "今日はたくさんの人がビールを買うのは、除夕のカウントダウンパーティーのためだよ。"
+    },
+    {
+      "zh": "我今次要去漁護署特色路線，睇下咁多啲魚塘同鄉野風光。",
+      "en": "I'm heading to the Fisheries Department's special route to see the fish ponds and countryside scenery.",
+      "ja": "漁護署の特色ルートへ行き、たくさんの魚場と田舎の風光を楽しみたい。"
+    },
+    {
+      "zh": "好多人話係今晚尾班車最抵，點解咁多人抢？",
+      "en": "Many people say the last bus is most important tonight, why are so many rushing?",
+      "ja": "最終バスが最重要だと言うのに、なぜみんなが走るのか不思議だ。"
+    },
+    {
+      "zh": "除夕海景好靚，我今次要搭去海邊睇倒數煙火。",
+      "en": "The New Year's Eve sea view is beautiful; I'm heading to the seaside to watch the countdown fireworks.",
+      "ja": "除夕の海景は美しく、海辺へ行きカウントダウンの煙火を見たい。"
+    },
+    {
+      "zh": "我今日走㗎漁護署10條特色路線，睇下咁多啲農田同漁村。",
+      "en": "I'm walking the 10 special routes of the Fisheries Department today, seeing many farms and villages.",
+      "ja": "漁護署の10条特色ルートを歩き、たくさんの農地と漁村を見学した。"
+    },
+    {
+      "zh": "點解今日好多人買咗「黑車」保險套，估計係為防止黑車呀！",
+      "en": "Why are many buying 'black car' insurance today, probably to avoid illegal black cars?",
+      "ja": "今日はたくさんの人が「黒車」保険を買うのは、違法な黒車を避けるためだよ。"
+    },
+    {
+      "zh": "我同朋友計劃仲坐去粉嶺軍地北村，睇下火場同消防嘅勁嘢。",
+      "en": "My friend plans to go to Fanling Military Area North Village to watch the fire and the fire brigade's effort.",
+      "ja": "友達と北村軍地へ行き、火事と消防隊の奮闘を見るんだ。"
+    },
+    {
+      "zh": "粉嶺倉庫起火，消防到場灌救，我今日唔使去那邊啦。",
+      "en": "The warehouse in Fanling caught fire, the fire brigade arrived to douse it, I won't go there today.",
+      "ja": "粉嶺の倉庫が火事になり、消防隊が消しに来たが、今日は行かない。"
+    },
+    {
+      "zh": "我今日買咗「特色路線」明信片，記住除夕海景。",
+      "en": "I bought a 'special route' postcard today, to remember the New Year's Eve sea view.",
+      "ja": "今日は「特色路線」の明信片を買い、除夕の海景を思い出すんだ。"
+    },
+    {
+      "zh": "今晚尾班車好多人，等咗好耐，點解唔使坐的士呀？",
+      "en": "Tonight many people wait for the last bus, it's been a while, why not take a taxi?",
+      "ja": "今夜の最終バスを待つ人が多く、長い間待ったが、タクシーに乗らないのか。"
+    },
+    {
+      "zh": "我今日喺店門外買咗熱騰騰嘅雞排，等咗尾班車返屋企。",
+      "en": "I bought a hot chicken cutlet outside the shop and am waiting for the last bus home, feeling very satisfied.",
+      "ja": "店の外で熱々のチキンカツを買い、最終バスを待って家に帰り、満足した。"
+    },
+    {
+      "zh": "點解今日好多人搭去芙蓉泌村，睇下斜坡有冇塌呀？",
+      "en": "Why are many heading to Fumong Bi Village to see if the slope has collapsed?",
+      "ja": "たくさんの人がフモンギン村へ行き、斜面が崩れたかどうか確認するのですか？"
+    },
+    {
+      "zh": "我今次要搭去海邊嘅特色路線，邊走邊食街邊睇除夕煙火。",
+      "en": "I'm taking the seaside special route today, walking while eating street food and watching the New Year fireworks.",
+      "ja": "海辺の特色ルートを歩き、辺りを散歩しながら除夕の煙火を見ます。"
+    }
+  ]
+}
